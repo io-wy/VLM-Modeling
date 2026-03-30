@@ -1,0 +1,7 @@
+result.json
+result-smoke.json
+result-uv-smoke.json
+/data
+/.venv
+/.uv-cache
+/Qwen3-VL-2B-Instruct

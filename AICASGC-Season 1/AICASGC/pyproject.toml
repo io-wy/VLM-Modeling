@@ -1,0 +1,27 @@
+[project]
+name = "aicasgc"
+version = "0.1.0"
+description = "Local uv project for the AICAS 2026 VLM inference benchmark."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch==2.8.0",
+  "torchvision==0.23.0",
+  "transformers==5.4.0",
+  "accelerate==1.13.0",
+  "datasets==4.8.4",
+  "Pillow==12.1.1",
+  "tqdm==4.67.3",
+  "psutil==7.2.2",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+torchvision = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
